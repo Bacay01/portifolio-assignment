@@ -1,0 +1,136 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+/* Navbar */
+.navbar{
+    padding: 15px 40px;
+    background-color: rgb(36, 36, 105);
+    color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.navbar1 {
+    width: 500px;
+    
+
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+
+}
+.navbar li a{
+    text-decoration: none;
+    color: antiquewhite;
+    padding: 30px;
+}
+.navbar li a:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+body {
+    background-color: rgb(3, 3, 86);
+    color: white;
+}
+/* Header */
+.hero{
+    background-color: rgb(6, 6, 47);
+    color: antiquewhite;
+    padding: 20px 40px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+.hero img{
+    width: 240px;
+    
+}
+
+.btn2{
+    border: none;
+    background-color: rgb(16, 16, 159);
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 18px;
+    border-radius: 8px;
+}
+.btn2:hover{background-color: brown;}
+/* section1 */
+section{
+    padding: 60px 40px;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* PERSONL PROJECT */
+.pro-1{
+    justify-content: center;
+
+}
+.pro-2{
+    border: 1px solid#1f0606;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    justify-self: center;
+    background-color: rgb(10, 9, 9);
+    
+}
+.pro-2 button{
+    margin: 20px 40px;
+    cursor: pointer;
+    background-color: rgb(55, 44, 44);
+    color: #ddd;
+    border: none;
+    
+}
+.pro-2 button:hover{
+    background-color: blue;
+}
+.pro-2 h3{
+    justify-self: center;
+    padding: 10px ;
+}
+
+.inp {
+    justify-self: center;
+    padding: 20px;
+    max-width: 400px;
+}
+.inp input {
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp textarea{
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp button{
+    width: 27%;
+    cursor: pointer;
+    padding: 10px;
+    margin-left: 73%;  
+    background-color: blue;  
+    border: none;
+
+}
